@@ -3,12 +3,13 @@ project:
   output-dir: docs
 
 website:
-  title: "Personal Website"
+  title: "Mingyang Fan"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - courses.qmd
+      - experiences.qmd
 
 format:
   html:

@@ -1,0 +1,13 @@
+---
+title: "Courses"
+---
+
+## Current Course
+
+- STAT545 ([Exploratory Data Analysis](https://ubc-stat.github.io/stat545/))
+- HUNU531 ([Human Nutrition Graduate Seminar](https://lfs-ps-2023.sites.olt.ubc.ca/files/2026/09/FNH-Graduate-Seminar-Handbook-2026-2027.pdf))
+
+## Past Courses
+
+- SPPH521 ([Statistics for Health Research](https://vancouver.calendar.ubc.ca/course-descriptions/courses/spphv-521-statistics-health-research))
+- HUNU500 ([Research Methods in Human Nutrition](https://vancouver.calendar.ubc.ca/course-descriptions/courses/hunuv-500-research-methods-human-nutrition))

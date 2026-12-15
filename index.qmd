@@ -1,11 +1,25 @@
 ---
-title: "Personal Website"
+title: "Mingyang Fan"
+about:
+  template: jolla
+  image: images/Headshot.jpg
+  links:
+    - icon: linkedin
+      text: linkedin
+      href: www.linkedin.com/in/mingyang-fan-5090062b2
+    - icon: github
+      text: Github
+      href: https://github.com/fanmingyg
 ---
 
-This is a Quarto website.
+I’m a Master’s student in Human Nutrition at UBC working at the intersection of nutrition, physical activity, and healthy aging. My research focuses on frailty, body composition, and physical function in older adults. I’m especially interested in improving real-world care and support for aging populations.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+## Education
 
-```{r}
-1 + 1
-```
+University of British Columbia | Vancouver, Canada\
+M.Sc. in Human Nutrition | Sept 2025 - Present
+
+University of British Columbia | Vancouver, Canada\
+B.Sc. in Food, Nutrition, and Health | Sept 2021 - May 2025
+
+

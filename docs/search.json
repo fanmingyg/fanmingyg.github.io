@@ -2,15 +2,36 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Personal Website",
+    "title": "Mingyang Fan",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "I’m a Master’s student in Human Nutrition at UBC working at the intersection of nutrition, physical activity, and healthy aging. My research focuses on frailty, body composition, and physical function in older adults. I’m especially interested in improving real-world care and support for aging populations."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Mingyang Fan",
+    "section": "Education",
+    "text": "Education\nUniversity of British Columbia | Vancouver, Canada\nM.Sc. in Human Nutrition | Sept 2025 - Present\nUniversity of British Columbia | Vancouver, Canada\nB.Sc. in Food, Nutrition, and Health | Sept 2021 - May 2025"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "STAT545 (Exploratory Data Analysis)\nHUNU531 (Human Nutrition Graduate Seminar)"
+  },
+  {
+    "objectID": "courses.html#current-course",
+    "href": "courses.html#current-course",
+    "title": "Courses",
+    "section": "",
+    "text": "STAT545 (Exploratory Data Analysis)\nHUNU531 (Human Nutrition Graduate Seminar)"
+  },
+  {
+    "objectID": "courses.html#past-courses",
+    "href": "courses.html#past-courses",
+    "title": "Courses",
+    "section": "Past Courses",
+    "text": "Past Courses\n\nSPPH521 (Statistics for Health Research)\nHUNU500 (Research Methods in Human Nutrition)"
   }
 ]
