@@ -1,0 +1,15 @@
+---
+title: "Professional Experience"
+---
+
+## Sofina Foods
+
+May–August 2024 \| Port Coquitlam, BC, Canada
+
+**Position:** Quality Assurance Summer Student
+
+**Responsibilities:**
+
+- Performed daily quality assurance checks, including monitoring temperature, microbial load, and packaging quality.
+- Designed Excel spreadsheets and product labels to improve product traceability and monitor blast-freezing duration.
+- Applied SOP and HACCP knowledge to identify potential hazards and ensure compliance with food safety regulations.

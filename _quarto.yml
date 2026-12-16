@@ -3,18 +3,40 @@ project:
   output-dir: docs
 
 website:
+  favicon: images/Favicon.png
   title: "Mingyang Fan"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - courses.qmd
-      - experiences.qmd
+      - sidebar:experience
+    right:
+      - href: "https://github.com/fanmingyg/fanmingyg.github.io"
+        text: "GitHub"
+        icon: github
+
+  sidebar:
+    - id: experience
+      title: "Experience"
+      style: "docked"
+      background: "light"
+      collapse-level: 2
+      contents:
+        - experience/research_experience.qmd
+        - experience/teaching_experience.qmd
+        - experience/professional_experience.qmd
+        - experience/training_certifications.qmd
+        - experience/conferences_presentations.qmd
+
 
 format:
   html:
     theme:
-      - cosmo
+      - cerulean
       - brand
     css: styles.css
     toc: true

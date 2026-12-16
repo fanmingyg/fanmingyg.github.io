@@ -1,0 +1,19 @@
+---
+title: "Research Experience"
+listing:
+  contents:
+    - "../research/macs.qmd"
+    - "../research/manp.qmd"
+  type: grid
+  grid-columns: 2
+  fields: [image, title]
+  image-height: 250px
+---
+
+Here are some of the research projects I have been involved in.
+
+::: {.callout-note}
+## Image Disclosure
+
+The project cover images were generated using AI for illustrative purposes and do not depict actual research participants.
+:::

@@ -6,7 +6,7 @@ about:
   links:
     - icon: linkedin
       text: linkedin
-      href: www.linkedin.com/in/mingyang-fan-5090062b2
+      href: https://www.linkedin.com/in/mingyang-fan-5090062b2
     - icon: github
       text: Github
       href: https://github.com/fanmingyg
@@ -22,4 +22,6 @@ M.Sc. in Human Nutrition | Sept 2025 - Present
 University of British Columbia | Vancouver, Canada\
 B.Sc. in Food, Nutrition, and Health | Sept 2021 - May 2025
 
-
+::: {.callout-note}
+All information on this website is current as of December 15, 2026.
+:::

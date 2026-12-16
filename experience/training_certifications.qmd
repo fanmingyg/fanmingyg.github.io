@@ -1,0 +1,11 @@
+---
+title: "Training & Certifications"
+---
+
+| Training / Certification | Organization  | Date Issued | Expiry Date |
+|--------------------------|---------------|-------------|--------------|
+| Phlebotomy Workshop      | BCIT          | Dec 2025    | N/A          |
+| Chemical Safety          | UBC           | Oct 2025    | Oct 2027     |
+| Biosafety                | UBC           | Oct 2025    | Oct 2027     |
+| FOODSAFE Level 1         | Fraser Health | Jan 2023    | Jan 2028     |
+| FOODSAFE Level 2         | Fraser Health | Jul 2026    | N/A          |
